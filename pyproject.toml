@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "airtag-tracker"
+version = "0.1.0"
+description = "AirTag Location History Tracker for macOS"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+
+dependencies = [
+    "click>=8.0",
+    "rich>=13.0",
+]
+
+[project.scripts]
+airtag = "tracker.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["tracker*"]
