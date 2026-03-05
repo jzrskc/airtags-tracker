@@ -7,7 +7,7 @@ A macOS CLI app for tracking the location history of your AirTags. Apple Find My
 ```
 ┌──────────────┐     screencapture      ┌──────────────┐     Vision OCR     ┌────────────┐
 │   Find My    │  ─────────────────▶    │  Screenshot  │  ──────────────▶   │  JSON text │
-│  (macOS app) │   -R x,y,w,h (regija) │  (.png temp) │   Apple AI engine  │  + bounding │
+│  (macOS app) │   -R x,y,w,h (region) │  (.png temp) │   Apple AI engine  │  + bounding │
 └──────────────┘                        └──────────────┘                    │    boxes    │
                                                                            └──────┬─────┘
                                                                                   │
